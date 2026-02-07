@@ -1,0 +1,1 @@
+setInterval(()=>{document.getElementById('datetime').innerText=new Date().toLocaleString();},1000);function confirmSubmit(){return confirm('Are you sure?');}
